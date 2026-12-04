@@ -8,7 +8,7 @@ const CONFIG = {
   email: 'banibarza19@gmail.com',
   github: 'https://github.com/Banibarza',
   linkedin: 'https://www.linkedin.com/in/bani-rafael-juarez-barza-67711b2b2/',
-  cv: 'docs/CV_Bani_Rafael_Juarez_Barza.pdf?v=3'   // PDF que baja el botón "Descargar CV" (sube ?v= al cambiarlo)
+  cv: 'docs/CV_Bani_Rafael_Juarez_Barza.pdf?v=4'   // PDF que baja el botón "Descargar CV" (sube ?v= al cambiarlo)
 };
 
 const SPLASHES = [
